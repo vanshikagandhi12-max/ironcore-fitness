@@ -117,20 +117,15 @@ function handleForm(form, successMessage) {
     });
   });
 
-form.addEventListener('submit', async event => {
+form.addEventListener('submit', event => {
     event.preventDefault();
 
     const valid = inputs.map(validateField).every(Boolean);
     if (!valid) return;
 
     showModal(successMessage);
-form.reset();
- showModal(successMessage);
-form.reset();
+    form.reset();
 });
-}
-  });
-}
 
 handleForm(
   $('#bookingForm'),

@@ -363,3 +363,9 @@ input:focus, select:focus, textarea:focus {
   transform: none !important;
   visibility: visible !important;
 }
+.reveal,
+.reveal.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}

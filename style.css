@@ -357,3 +357,9 @@ input:focus, select:focus, textarea:focus {
   .footer-inner { flex-direction: column; }
   .map-frame { height: 270px; }
 }
+/* Fix: make all website sections visible */
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}

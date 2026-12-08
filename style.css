@@ -319,12 +319,13 @@ input:focus, select:focus, textarea:focus {
 .modal-box h3 { color: var(--accent); margin-bottom: 10px; }
 .modal-box p { color: var(--muted); margin-bottom: 20px; }
 
-.reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity .7s, transform .7s;
+.reveal,
+.reveal.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+  transition: none !important;
 }
-.reveal.visible { opacity: 1; transform: none; }
 
 @media(max-width: 850px) {
   .menu-toggle { display: flex; }
